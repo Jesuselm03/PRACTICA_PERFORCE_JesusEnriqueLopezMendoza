@@ -1,4 +1,6 @@
-﻿# Práctica FDV: Control de versiones con Perforce
+ # Los pasos mencionados se encuentran realizados en el depot del curso 
+ 
+ # Práctica FDV: Control de versiones con Perforce
 
 **Pasos a seguir en la práctica**
 
