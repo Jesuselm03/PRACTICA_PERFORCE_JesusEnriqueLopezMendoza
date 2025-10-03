@@ -1,0 +1,3 @@
+Fichero de presentación para la práctica de Perforce de Jesús Enrique López Mendoza.
+
+Mi experiencia con el desarrollo de videojuegos ha sido, principalmente, el desarrollo de mods de forma autodidacta.
